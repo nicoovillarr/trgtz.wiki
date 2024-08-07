@@ -31,3 +31,16 @@ echo 'export ANDROID_SDK_ROOT=$HOME/Android/Sdk/cmdline-tools/latest' >> ~/.bash
 echo 'export PATH=$PATH:$ANDROID_SDK_ROOT/bin' >> ~/.bashrc
 source ~/.bashrc
 ```
+
+## Install and accept Android stuff
+```
+yes | sdkmanager --licenses
+sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0"
+
+yes | sdkmanager --licenses
+```
+
+## Verify installation
+```
+flutter doctor
+```
