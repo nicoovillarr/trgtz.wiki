@@ -5,8 +5,6 @@ sudo tar xf flutter_linux_3.24.0-stable.tar.xz -C /usr/local
 
 echo 'export PATH="$PATH:/usr/local/flutter/bin"' >> ~/.bashrc
 source ~/.bashrc
-
-flutter doctor
 ```
 
 ## Install Android Studio
