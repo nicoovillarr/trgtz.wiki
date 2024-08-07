@@ -12,7 +12,7 @@ flutter doctor
 ## Install Android Studio
 ```
 sudo apt-get update
-sudo apt-get install -y wget unzip openjdk-11-jdk
+sudo apt-get install -y wget unzip openjdk-17-jdk
 
 wget https://redirector.gvt1.com/edgedl/android/studio/ide-zips/2023.1.1.19/android-studio-2023.1.1.19-linux.tar.gz
 sudo tar -xzf android-studio-2023.1.1.19-linux.tar.gz -C /usr/local
